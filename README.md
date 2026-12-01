@@ -2,11 +2,15 @@
 
 SMU MITB Artificial Intelligence student with a background in business and marketing, building practical AI prototypes, human-in-the-loop systems, and data-informed decision tools.
 
-## Featured project
+## Featured projects
 
 ### [Personal Academic Planner](https://github.com/selenasj/personal-academic-planner)
 
 An LLM-assisted academic planning prototype combining bounded OpenRouter integration, deterministic Python validation, version-aware approval, and user-controlled preferences. The model cannot directly modify an approved plan.
+
+### [Singapore Haze Early-Warning](https://github.com/selenasj/singapore-haze-early-warning)
+
+A personal portfolio extract from a group academic project, covering 06:00 cutoff-aligned data preparation, next-24-hour target design, data-quality checks, season-held-out XGBoost evaluation, and responsible interpretation of rare-event metrics. The public repository uses synthetic examples and excludes teammate-owned code.
 
 ## Current interests
 

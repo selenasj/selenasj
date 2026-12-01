@@ -12,6 +12,10 @@ An LLM-assisted academic planning prototype combining bounded OpenRouter integra
 
 A personal portfolio extract from a group academic project, covering 06:00 cutoff-aligned data preparation, next-24-hour target design, data-quality checks, season-held-out XGBoost evaluation, and responsible interpretation of rare-event metrics. The public repository uses synthetic examples and excludes teammate-owned code.
 
+### [Five-Year Savings Decision Tool](https://github.com/selenasj/savings-tradeoff-analysis)
+
+A focused reconstruction of my Module 3 contribution to a team coursework project, using synthetic assumptions to demonstrate 60-month scenario analysis, expenditure-based spending floors, and native Excel Data Tables for dining, recreation, and transport trade-offs.
+
 ## Current interests
 
 - AI solutions and implementation

@@ -16,6 +16,10 @@ A personal portfolio extract from a group academic project, covering 06:00 cutof
 
 A focused reconstruction of my Module 3 contribution to a team coursework project, using synthetic assumptions to demonstrate 60-month scenario analysis, expenditure-based spending floors, and native Excel Data Tables for dining, recreation, and transport trade-offs.
 
+### [Customer Retention Cohort Analysis](https://github.com/selenasj/customer-retention-cohort-analysis)
+
+A privacy-safe portfolio reconstruction of my customer-retention analysis contribution to a team coursework project, using synthetic orders to demonstrate acquisition cohorts, a defined 90-day repeat-purchase metric, and descriptive second-purchase timing analysis.
+
 ## Current interests
 
 - AI solutions and implementation
